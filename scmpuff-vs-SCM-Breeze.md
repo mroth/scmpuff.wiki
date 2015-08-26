@@ -46,7 +46,7 @@ buggy.  I've attempted to contribute some [patches to SCM Breeze over the
 years][patches], but felt like it was time for a rewrite with a different focus
 and philosophy.
 
-That said, I don't see scmpuff as a competitor for scm_breeze, but rather as a complimentary tool for people who may prefer a "lite" version.
+That said, I don't see scmpuff as a competitor for scm_breeze, but rather as a complementary tool for people who may prefer a "lite" version.
 
 [patches]: https://github.com/ndbroadbent/scm_breeze/issues?q=author%3Amroth
 
