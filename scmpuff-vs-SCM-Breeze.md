@@ -32,11 +32,8 @@ There are also some philosophical differences that underpin the design:
 
 
 ### Okay but really, _why_ did you clone SCM Breeze?
-Well, you see, I went drinking with some of the IoJS guys and one thing led to
-another and when I woke up I had a bad hangover and noticed my text editor was
-open...
 
-Okay in all seriousness, SCM Breeze is a great tool, and has been an
+SCM Breeze is a great tool, and had been an
 indispensable part of my daily workflow for years.
 
 That said, it does a lot more than I need, and I have a bit of an obsession with
